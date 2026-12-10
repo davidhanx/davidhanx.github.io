@@ -4,10 +4,11 @@ layout: homepage
 
 ## About Me
 
-I am an **AI PhD** at [BAIR](https://bair.berkeley.edu/), UC Berkeley. I design benchmarks for long-horizon, economically valuable work by AI agents, and study how agents can close the capability gaps those benchmarks reveal.
+I am an **AI PhD** at [BAIR](https://bair.berkeley.edu/), UC Berkeley, building benchmarks **not just to grade AI, but to aim it**. I co-lead [Agents’ Last Exam](https://agents-last-exam.org/), which tracks how agents automate knowledge work and production across industries, and [OpenRSI Index](https://index.openrsi.foundation), a launchpad for scalable discovery where anyone can pose a problem, data production and deployment turn into new evals, and recursive self-improvement pushes the boundaries of intelligence and science.
 
 ## Research Interests
 
+- **Recursive self-improvement:** turning deployment into new evals that aim AI at the most important problems across fields
 - **AI agents:** agents that complete long-horizon, real-world tasks reliably
 - **AI evaluation:** living benchmarks with verifiable, economically grounded outcomes
 - **Multimodal:** perception and reasoning across vision and language
@@ -15,6 +16,10 @@ I am an **AI PhD** at [BAIR](https://bair.berkeley.edu/), UC Berkeley. I design 
 
 ## News
 
+- **[Dec 2026]** Released [OpenRSI-AI-Infra-Bench](https://x.com/OpenRSI/status/2128614808832630799) with the SGLang-Omni team: on production serving tasks the top agent averages a **2.27× speedup**, and our broader effort has **14 PRs merged upstream**.
+- **[Dec 2026]** Released [OpenPhysics-Bench](https://x.com/OpenRSI/status/2127902646539591833): **50 open physics problems** vetted by 42 physicists; agents produced a complete machine-checked proof of the 1957 Gell-Mann–Brueckner formula.
+- **[Nov 2026]** The ALE Astronomy track found [**127 new trans-Neptunian object candidates**](https://x.com/OpenRSI/status/2125687919260406231) in archival telescope images, all open-sourced.
+- **[2026]** [Agents’ Last Exam](https://agents-last-exam.org/), [JobBench](https://job-bench.github.io/), and [MLS-Bench](https://mls-bench.com/) (**Oral**) are accepted to the **NeurIPS 2026 Evaluations & Datasets Track**.
 - **[Jul 2026]** OpenAI reports [GPT-5.6](https://openai.com/index/gpt-5-6/) results on [Agents’ Last Exam](https://agents-last-exam.org/) to evaluate long-horizon professional work.
 - **[Jul 2026]** Agents’ Last Exam has received **140+ media mentions across 120+ outlets worldwide**, including [InfoWorld](https://www.infoworld.com/article/4195478/openai-launches-chatgpt-work-as-it-broadens-gpt-5-6-rollout.html), [ITmedia AI+](https://www.itmedia.co.jp/aiplus/article/2607/10/2000000183/), [ZDNet Korea](https://zdnet.co.kr/view/?no=20260710091128), [The Paper](https://www.thepaper.cn/newsDetail_forward_33556391), [InfoQ China](https://www.infoq.cn/news/iqUrh3vqeO4xszUa1bCd), [VentureBeat](https://venturebeat.com/technology/surprise-upset-gpt-5-5-beats-claude-fable-5-on-brutal-new-agents-last-exam-benchmark), [The Batch](https://www.deeplearning.ai/the-batch/issue-358), [South China Morning Post](https://www.scmp.com/tech/tech-trends/article/3358639/ai-agents-provide-economic-value-are-next-frontier-says-meta-ai-research-chief), and [AINews](https://news.smol.ai/issues/26-06-09-anthropic-claude-fable-5).
 - **[Jun 2026]** [MLS-Bench](https://mls-bench.com/) is accepted to the **AI for Math Workshop at ICML 2026**.
