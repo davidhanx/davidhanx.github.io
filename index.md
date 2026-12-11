@@ -4,7 +4,9 @@ layout: homepage
 
 ## About Me
 
-I am an **AI PhD** at [BAIR](https://bair.berkeley.edu/), UC Berkeley, building benchmarks **not just to grade AI, but to aim it**. I co-lead [Agents’ Last Exam](https://agents-last-exam.org/), which tracks how agents automate knowledge work and production across industries, and [OpenRSI Index](https://index.openrsi.foundation), a launchpad for scalable discovery where anyone can pose a problem, data production and deployment turn into new evals, and recursive self-improvement pushes the boundaries of intelligence and science.
+I am an AI PhD at [BAIR](https://bair.berkeley.edu/), UC Berkeley. Previously, benchmarks were used to evaluate how effectively agents could automate workflows across industries. With agents approaching or surpassing human capabilities, benchmarks and verifiers become active engines for solving open problems.
+
+I co-lead [Agents’ Last Exam](https://agents-last-exam.org/) to measure agent performance across real-world knowledge work and production, and [OpenRSI Index](https://index.openrsi.foundation/) to transform verifiers and environments into a scalable problem-solving launchpad that pushes forward the boundaries of science and intelligence.
 
 ## Research Interests
 
